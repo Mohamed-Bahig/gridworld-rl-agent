@@ -21,6 +21,15 @@ python -m gridworld.simulator
 python -m gridworld.visualization
 ```
 
+Direct script execution also works:
+
+```sh
+python gridworld/value_iteration.py
+python gridworld/policy_iteration.py
+python gridworld/simulator.py
+python gridworld/visualization.py
+```
+
 Run Value Iteration before the other modules because they use its saved results. The simulation starts at (4, 2), uses seed 42, and stops after terminal Exit or 500 actions. The Exit action counts as a step and collects the terminal reward. A timeout means Exit was not taken before the limit.
 
 ## Results and report

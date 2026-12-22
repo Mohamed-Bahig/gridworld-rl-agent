@@ -2,6 +2,10 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
+if not __package__:
+    from _script import script_package
+    __package__ = script_package()
+
 from .environment import ROWS, COLS, is_terminal
 from .value_iteration import RESULTS_DIR, load_vi_results
 

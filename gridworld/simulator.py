@@ -3,6 +3,10 @@ import random
 from statistics import mean, stdev
 from math import sqrt
 
+if not __package__:
+    from _script import script_package
+    __package__ = script_package()
+
 from .environment import GAMMA, ROWS, COLS, make_grid, is_terminal, transitions
 from .value_iteration import RESULTS_DIR, load_vi_results
 

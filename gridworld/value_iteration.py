@@ -1,6 +1,10 @@
 import json
 from pathlib import Path
 
+if not __package__:
+    from _script import script_package
+    __package__ = script_package()
+
 from .environment import (
     GAMMA, THETA, ROWS, COLS, ACTIONS, MOVES, ARROWS, CASES,
     make_grid, is_terminal, move, transitions, bellman_backup, greedy_policy, initial_values,

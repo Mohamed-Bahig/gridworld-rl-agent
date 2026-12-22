@@ -2,6 +2,10 @@ import json
 import random
 import time
 
+if not __package__:
+    from _script import script_package
+    __package__ = script_package()
+
 from .environment import (
     ACTIONS, CASES, ROWS, COLS, THETA, make_grid, bellman_backup,
     greedy_policy, is_terminal, initial_values,
