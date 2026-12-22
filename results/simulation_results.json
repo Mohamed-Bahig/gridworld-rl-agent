@@ -1,0 +1,106 @@
+[
+  {
+    "R1": 100,
+    "R2": 110,
+    "episodes": 10000,
+    "start_state": [
+      4,
+      2
+    ],
+    "max_steps": 500,
+    "seed": 42,
+    "average_return": 70.97082123140362,
+    "return_standard_error": 0.08723453538694806,
+    "average_steps": 10.7632,
+    "outcome_counts": {
+      "R1": 8605,
+      "R2": 1395,
+      "timeout": 0
+    },
+    "outcome_percentages": {
+      "R1": 86.05,
+      "R2": 13.95,
+      "timeout": 0.0
+    },
+    "expected_value": 70.9878,
+    "return_difference": -0.01697876859637404
+  },
+  {
+    "R1": 10,
+    "R2": 100,
+    "episodes": 10000,
+    "start_state": [
+      4,
+      2
+    ],
+    "max_steps": 500,
+    "seed": 42,
+    "average_return": 58.874734283392165,
+    "return_standard_error": 0.12061417772052632,
+    "average_steps": 10.9086,
+    "outcome_counts": {
+      "R1": 160,
+      "R2": 9840,
+      "timeout": 0
+    },
+    "outcome_percentages": {
+      "R1": 1.6,
+      "R2": 98.4,
+      "timeout": 0.0
+    },
+    "expected_value": 58.9489,
+    "return_difference": -0.07416571660783688
+  },
+  {
+    "R1": 1,
+    "R2": 10,
+    "episodes": 10000,
+    "start_state": [
+      4,
+      2
+    ],
+    "max_steps": 500,
+    "seed": 42,
+    "average_return": 32.16229438462721,
+    "return_standard_error": 0.041177749354891796,
+    "average_steps": 471.9046,
+    "outcome_counts": {
+      "R1": 1102,
+      "R2": 19,
+      "timeout": 8879
+    },
+    "outcome_percentages": {
+      "R1": 11.02,
+      "R2": 0.19,
+      "timeout": 88.79
+    },
+    "expected_value": 32.1769,
+    "return_difference": -0.014605615372794034
+  },
+  {
+    "R1": 10,
+    "R2": 15,
+    "episodes": 10000,
+    "start_state": [
+      4,
+      2
+    ],
+    "max_steps": 500,
+    "seed": 42,
+    "average_return": 32.19237836459101,
+    "return_standard_error": 0.040193458819828505,
+    "average_steps": 471.9046,
+    "outcome_counts": {
+      "R1": 1102,
+      "R2": 19,
+      "timeout": 8879
+    },
+    "outcome_percentages": {
+      "R1": 11.02,
+      "R2": 0.19,
+      "timeout": 88.79
+    },
+    "expected_value": 32.2111,
+    "return_difference": -0.018721635408994075
+  }
+]
